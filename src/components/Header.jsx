@@ -62,9 +62,6 @@ const repodatax=await axios.get(`https://api.github.com/users/${username}/repos`
 setrepodata(repodatax.data);
 
 
-console.log(repodatax.data);
-
-
 }
 
 

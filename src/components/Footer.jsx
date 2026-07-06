@@ -3,7 +3,6 @@ import { useState } from 'react'
 const Footer = ({prop,username}) => {
 
 
-  console.log(username);
 
 const urlforimage=`https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=${username}&theme=github_dark`;
 
@@ -11,10 +10,6 @@ const urlcontributions=`https://ghchart.rshah.org/006d32/${username}`
 
 
 const contributionsgraph=`https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=${username}&theme=github_dark`;
-
-console.log(urlforimage);
-console.log(urlcontributions);
-console.log(contributionsgraph);
 
   return (
     <div>
